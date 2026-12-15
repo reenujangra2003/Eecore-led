@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0e1a11;
+  --color-muted: #55655a;
+  --color-brand: #1d7a2b;
+  --color-brand-dark: #125a1f;
+  --color-lime: #b5cc05;
+  --color-mist: #f4f7f3;
+  --color-line: #dfe7de;
+  --font-display: "Sora Variable", system-ui, sans-serif;
+  --font-sans: "Manrope Variable", system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-white font-sans text-ink antialiased; }
+  h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; letter-spacing: -0.025em; }
+  :focus-visible { outline: 3px solid var(--color-brand); outline-offset: 3px; }
+  button { cursor: pointer; }
+}
+
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center rounded-full border px-7 text-sm font-bold transition-colors;
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12; }
+  .section { @apply py-16 sm:py-24 lg:py-32; }
+  .h1 { @apply text-4xl font-semibold leading-[1.08] sm:text-5xl lg:text-7xl; }
+  .h2 { @apply text-3xl font-semibold leading-tight sm:text-4xl lg:text-5xl; }
+  .lede { @apply max-w-[58ch] text-base leading-relaxed text-muted sm:text-lg; }
+  .btn-solid { @apply btn border-brand bg-brand text-white hover:border-brand-dark hover:bg-brand-dark; }
+  .btn-line { @apply btn border-ink/20 bg-white text-ink hover:border-ink; }
+  .chip { @apply rounded-full border border-line bg-white px-5 py-2.5 text-sm font-bold transition-colors hover:border-brand aria-pressed:border-brand aria-pressed:bg-brand aria-pressed:text-white; }
+  .field { @apply w-full rounded-xl border border-line bg-white px-4 py-3 text-base font-normal focus:border-brand; }
+  .ticks li { @apply relative mt-3 pl-7 before:absolute before:left-0 before:top-2.5 before:size-2 before:rotate-45 before:bg-brand; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+}

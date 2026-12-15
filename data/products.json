@@ -1,0 +1,1243 @@
+[
+ {
+  "name": "Outdoor LED Video Wall",
+  "slug": "outdoor-led-video-wall",
+  "category": "video-walls",
+  "page": 7,
+  "intro": "Our Fixed Outdoor LED Video Wall is built to perform in all outdoor conditions. Strong, reliable, and easy to maintain, it delivers bright, clear visuals that grab attention — whether in rain, heat, or shine.",
+  "features": [
+   "Strong design, made to last outdoors",
+   "Easy to service and maintain",
+   "Bright and vibrant visuals",
+   "High-quality images with great clarity",
+   "Creates strong impact and audience engagement",
+   "Works well in any environment or setup",
+   "Smooth performance in all weather",
+   "Pixel options: P3.07mm, P4mm, P5mm, P6mm, P10mm"
+  ],
+  "applications": [],
+  "why": "",
+  "specs": [
+   [
+    "Parameter",
+    "P3.07 Outdoor",
+    "P4 Outdoor",
+    "P5 Outdoor",
+    "P6 Outdoor",
+    "P10 Outdoor"
+   ],
+   [
+    "Pixel Pitch",
+    "3.07 mm",
+    "4 mm",
+    "5 mm",
+    "6 mm",
+    "10 mm"
+   ],
+   [
+    "LED Type",
+    "SMD 3-in-1",
+    "SMD 3-in-1",
+    "SMD 3-in-1",
+    "SMD 3-in-1",
+    "SMD 3-in-1"
+   ],
+   [
+    "Pixel Density",
+    "~105,688 px/m²",
+    "~62,500 px/m²",
+    "~40,000 px/m²",
+    "~27,777 px/m²",
+    "~10,000 px/m²"
+   ],
+   [
+    "Brightness",
+    "5,000–6,500 nits",
+    "5,000–6,500 nits",
+    "5,000–6,500 nits",
+    "5,000–6,500 nits",
+    "5,000–6,500 nits"
+   ],
+   [
+    "Viewing Distance",
+    "3–30 m",
+    "4–40 m",
+    "5–50 m",
+    "6–60 m",
+    "10–100 m"
+   ],
+   [
+    "Viewing Angle",
+    "H: 140° / V: 120°",
+    "H: 140° / V: 120°",
+    "H: 140° / V: 120°",
+    "H: 140° / V: 120°",
+    "H: 140° / V: 120°"
+   ],
+   [
+    "Module Size (mm)",
+    "320×160 /",
+    "320×160 /",
+    "320×160 /",
+    "192×192",
+    "320×160 /"
+   ],
+   [
+    "Cabinet Material",
+    "Iron / Aluminum",
+    "Iron / Aluminum",
+    "Iron / Aluminum",
+    "Iron / Aluminum",
+    "Iron / Aluminum"
+   ],
+   [
+    "Refresh Rate",
+    "≥1920 Hz (up to 3840 Hz)",
+    "≥1920 Hz (up to 3840 Hz)",
+    "≥1920 Hz (up to 3840 Hz)",
+    "≥1920 Hz (up to 3840 Hz)",
+    "≥1920 Hz (up to 3840 Hz)"
+   ],
+   [
+    "Operating Temp.",
+    "–20°C to +60°C",
+    "–20°C to +60°C",
+    "–20°C to +60°C",
+    "–20°C to +60°C",
+    "–20°C to +60°C"
+   ],
+   [
+    "Waterproof Rating",
+    "IP65 Front / IP54",
+    "IP65 / IP54",
+    "IP65 / IP54",
+    "IP65 / IP54",
+    "IP65 / IP54"
+   ],
+   [
+    "Lifetime (hrs)",
+    "≥100,000 hrs",
+    "≥100,000 hrs",
+    "≥100,000 hrs",
+    "≥100,000 hrs",
+    "≥100,000 hrs"
+   ]
+  ]
+ },
+ {
+  "name": "Indoor LED Video Wall",
+  "slug": "indoor-led-video-wall",
+  "category": "video-walls",
+  "page": 9,
+  "intro": "Our Fixed Indoor LED Display is designed to transform indoor spaces with bright, clear, and engaging visuals. Perfect for retail stores, theatres, corporate lobbies, banks, and control centres, it creates immersive experiences that capture attention and communicate with impact. Whether you want to showcase your brand, engage customers, or improve communication, this display delivers stunning visuals and smooth performance. Built with the latest LED technology, it is reliable, versatile, and customizable to fit your space.",
+  "features": [
+   "Bright, high-quality images with sharp clarity",
+   "Sleek design with superior craftsmanship",
+   "Easy content control and management",
+   "Flexible customization options",
+   "Advanced connectivity for smooth operation",
+   "Pixel options: P1.5mm, P1.8mm, P2mm, P2.5mm, P3mm"
+  ],
+  "applications": [],
+  "why": "",
+  "specs": [
+   [
+    "Parameter",
+    "P1.5 Indoor",
+    "P1.86 Indoor",
+    "P2 Indoor",
+    "P2.5 Indoor",
+    "P3 Indoor"
+   ],
+   [
+    "Pixel Pitch",
+    "1.5 mm",
+    "1.86 mm",
+    "2.0 mm",
+    "2.5 mm",
+    "3.0 mm"
+   ],
+   [
+    "LED Type",
+    "SMD 3-in-1",
+    "SMD 3-in-1",
+    "SMD 3-in-1",
+    "SMD 3-in-1",
+    "SMD 3-in-1"
+   ],
+   [
+    "Pixel Density",
+    "~444,444 px/m²",
+    "~288,906 px/m²",
+    "~250,000 px/m²",
+    "~160,000 px/m²",
+    "~111,111 px/m²"
+   ],
+   [
+    "Brightness",
+    "800–1,200 nits",
+    "800–1,200 nits",
+    "800–1,200 nits",
+    "800–1,200 nits",
+    "800–1,200 nits"
+   ],
+   [
+    "Viewing Distance",
+    "1.5–15 m",
+    "1.8–18 m",
+    "2–20 m",
+    "2.5–25 m",
+    "3–30 m"
+   ],
+   [
+    "Viewing Angle",
+    "H: 140° / V: 120°",
+    "H: 140° / V: 120°",
+    "H: 140° / V: 120°",
+    "H: 140° / V: 120°",
+    "H: 140° / V: 120°"
+   ],
+   [
+    "Module Size",
+    "320×160",
+    "320×160",
+    "320×160",
+    "320×160",
+    "320×160"
+   ],
+   [
+    "Cabinet Size",
+    "640×480 mm",
+    "640×480 mm",
+    "640×480 mm",
+    "640×480 mm",
+    ""
+   ],
+   [
+    "Cabinet Material",
+    "Die-Cast Aluminum",
+    "Die-Cast Aluminum",
+    "Die-Cast Aluminum",
+    "Die-Cast Aluminum",
+    "Die-Cast Aluminum"
+   ],
+   [
+    "Refresh Rate",
+    "≥1920 Hz (up to 3840 Hz)",
+    "≥1920 Hz (up to 3840 Hz)",
+    "≥1920 Hz (up to 3840 Hz)",
+    "≥1920 Hz (up to 3840 Hz)",
+    "≥1920 Hz (up to 3840 Hz)"
+   ],
+   [
+    "Operating Temp.",
+    "–10°C to+50°C",
+    "–10°C to +50°C",
+    "–10°C to +50°C",
+    "–10°C to +50°C",
+    "–10°C to +50°C"
+   ],
+   [
+    "Waterproof",
+    "IP30 (indoor use)",
+    "IP30",
+    "IP30",
+    "IP30",
+    "IP30"
+   ],
+   [
+    "Lifetime (hrs)",
+    "≥100,000 hrs",
+    "≥100,000 hrs",
+    "≥100,000 hrs",
+    "≥100,000 hrs",
+    "≥100,000 hrs"
+   ]
+  ]
+ },
+ {
+  "name": "LED Rental Cabinets",
+  "slug": "led-rental-cabinets",
+  "category": "video-walls",
+  "page": 11,
+  "intro": "Our Rental Outdoor LED Display is the perfect solution for events that demand bright, sharp, and reliable visuals. Designed for frequent setup and dismantling, it combines durability with ease of use, making it ideal for concerts, corporate events, retail promotions, and more. Built with advanced SMD technology, it delivers excellent brightness that can be adjusted to match any environment. The cabinet is lightweight, slim, and equipped with a quick-lock system, allowing fast installation and easy handling by a single person. With three-layer waterproofing and a robust design, it ensures smooth performance in both indoor and outdoor conditions.",
+  "features": [
+   "Lightweight, slim cabinet for easy transport and setup",
+   "Quick-lock system for fast installation and dismantling",
+   "Three-layer waterproof protection",
+   "Brightness control adaptable to any environment",
+   "Seamless integration and smooth visuals",
+   "Low power consumption with high refresh rate",
+   "Easy front or rear maintenance",
+   "Pixel option: P4.8mm"
+  ],
+  "applications": [],
+  "why": "",
+  "specs": [
+   [
+    "Parameter Model",
+    "Outdoor P6"
+   ],
+   [
+    "LED Lamp",
+    "SMD2525/2727"
+   ],
+   [
+    "Pixel Pitch",
+    "6mm"
+   ],
+   [
+    "Pixel Density",
+    "27,778 pixels/m2"
+   ],
+   [
+    "Pixels Per Panel",
+    "Pixels Per Panel 9,216 pixels"
+   ],
+   [
+    "Module Size",
+    "288 X 288mm"
+   ],
+   [
+    "Module Resolution",
+    "48*48 dots"
+   ],
+   [
+    "Panel Resolution",
+    "96*96 dots"
+   ],
+   [
+    "Panel Weight",
+    "9 KGS"
+   ],
+   [
+    "Module Maintenance",
+    "Front/Rear"
+   ],
+   [
+    "Brightness",
+    "4500 Nits"
+   ],
+   [
+    "Aspect Ratio",
+    "1:1"
+   ],
+   [
+    "Panel Area",
+    "0.331776"
+   ],
+   [
+    "Recommended Viewing Distance",
+    "≥6M"
+   ],
+   [
+    "Environment",
+    "Outdoor"
+   ],
+   [
+    "Protection level",
+    "IP65"
+   ],
+   [
+    "Material",
+    "Die-cast Aluminium"
+   ],
+   [
+    "Refresh Rate",
+    "3840@60 Hz"
+   ]
+  ]
+ },
+ {
+  "name": "Transparent Holographic LED Display",
+  "slug": "transparent-holographic-led",
+  "category": "specialty",
+  "page": 13,
+  "intro": "Step into the future of visual communication with our Transparent Holographic LED Display — a revolutionary signage solution that delivers eye-catching 3D-like visuals while keeping the background visible. Perfect for showrooms, malls, events, and premium retail spaces, it blends high transparency, vibrant colors, and advanced LED technology to create an unforgettable advertising experience. Our Indoor Hologram Film Screen is a global innovation: ultra-light (just 2 kg/m²), ultra-thin (1–3 mm), and up to 90% transparent. It installs easily without bulky frames, can be spliced to any size, and even bent or cut for custom shapes. Sleek, modern, and high-performing — this is where innovation meets impact, helping your brand stand out and captivate audiences like never before.",
+  "features": [],
+  "applications": [],
+  "why": "",
+  "specs": [
+   [
+    "Specification",
+    "Details"
+   ],
+   [
+    "Pixel Pitch",
+    "3.508mm / 3.91mm / 5mm / 6.25mm / 8mm / 10mm / 16mm / 20mm / 30mm / 40mm / 50mm"
+   ],
+   [
+    "Display Thickness",
+    "1 – 3 mm"
+   ],
+   [
+    "LED Chip",
+    "SMD1515, SMD2020"
+   ],
+   [
+    "Product Size",
+    "1150×225mm / 1150×125mm / 1150×160mm / 1150×200mm / 1160×256mm / 1150×320mm"
+   ],
+   [
+    "Power Consumption",
+    "Average: 200 W/m² ; Maximum: 600 W/m²"
+   ],
+   [
+    "Screen Weight",
+    "3 kg/m²"
+   ],
+   [
+    "Power Supply Brand",
+    "YUANCHI"
+   ],
+   [
+    "Screen Transparency",
+    ">70% – 90%"
+   ],
+   [
+    "IP Rating",
+    "IP45"
+   ],
+   [
+    "Average Lifespan",
+    "≥100,000 operating hours"
+   ],
+   [
+    "Power Requirements",
+    "110–220V ±10%; AC 50/60Hz"
+   ],
+   [
+    "Screen Brightness",
+    "800 – 5000 cd/m²"
+   ],
+   [
+    "Viewing Distance",
+    "Clear image visible at 3m – 250m"
+   ],
+   [
+    "Viewing Angle",
+    "Horizontal ≥160° ; Vertical ≥140°"
+   ],
+   [
+    "Gray Level",
+    "≥16 bit"
+   ],
+   [
+    "Color Temperature",
+    "5500K – 15000K (adjustable)"
+   ],
+   [
+    "Driving Method",
+    "Static"
+   ],
+   [
+    "Attenuation Rate",
+    "Less than 0.05% in 2 years"
+   ],
+   [
+    "Refresh Rate",
+    "≥3840 Hz"
+   ],
+   [
+    "Frame Rate",
+    "≥60 Hz"
+   ],
+   [
+    "Trouble-Free Operating Time",
+    "≥10,000 hours"
+   ],
+   [
+    "LED Chip Failure Rate",
+    "≤1 / 10,000"
+   ],
+   [
+    "Control System",
+    "Colorlight / Novastar"
+   ],
+   [
+    "Operating Environment",
+    "-10°C ~ +65°C"
+   ],
+   [
+    "Installation Method",
+    "Adhering to glass, Hanging installation, Fixed installation. Supports arbitrary size cropping and bending"
+   ]
+  ]
+ },
+ {
+  "name": "Curve LED Display",
+  "slug": "curve-led-display",
+  "category": "video-walls",
+  "page": 15,
+  "intro": "Flat LED displays are common, but they don't always suit every space. Curved LED displays add a new dimension, offering flexibility, immersive viewing, and striking visuals. They are widely used in advertising, events, retail, architectural spaces, auditoriums, and even premium entertainment setups. With their ability to create naked-eye 3D effects and unique shapes, curved screens are fast becoming the display choice of the future. Our Curved LED Video Walls combine high resolution, design flexibility, and strong durability, making them perfect for both indoor and outdoor use.",
+  "features": [
+   "Better Visual Experience – The natural curvature matches the human eye, providing an immersive, cinema-like effect.",
+   "Wider Viewing Angle – Reduces light impact, delivering clear visuals from multiple angles.",
+   "Naked-eye 3D Effect – Large curved displays enhance depth and immersion, creating stunning 3D visuals without glasses.",
+   "Creative Designs – Options like cylindrical and spherical screens make your display stand out.",
+   "High Flexibility – Adaptable to different shapes and environments, including wrapping around columns for unique advertising impact.",
+   "P1.5 / P1.8 / P2.0 → Ultra-fine pitch, ideal for auditoriums, control rooms, and premium showrooms.",
+   "P2.5 → Most popular indoor choice for exhibitions, malls, retail, and stage setups.",
+   "P3 / P4 → Balanced resolution, suitable for large venues with medium viewing distances."
+  ],
+  "applications": [],
+  "why": "",
+  "specs": null
+ },
+ {
+  "name": "90° L-Shape LED Video Wall",
+  "slug": "l-shape-led-video-wall",
+  "category": "video-walls",
+  "page": 17,
+  "intro": "The 90° L-Shape Digital LED Video Wall is a space-efficient solution for corners, pillars, and architectural structures. Its seamless right-angle design allows content to flow smoothly across panels, creating an immersive and uninterrupted viewing experience. Suitable for indoor and outdoor applications.",
+  "features": [
+   "Seamless 90° L-shape design for creative installations",
+   "Pixel options: Indoor – P1.86 / P2 / P2.5 / P4 | Outdoor – P4 / P6 / P10",
+   "High brightness and vibrant colors",
+   "Durable MS/Aluminum body with weatherproof options",
+   "Supports images, videos, 3D content, and live feeds",
+   "Multiple connectivity: HDMI, USB, LAN, Wi-Fi",
+   "Energy-efficient and long-lasting"
+  ],
+  "applications": [
+   "Malls, airports, showrooms, exhibitions, stage events, retail spaces, corporate environments"
+  ],
+  "why": "",
+  "specs": null
+ },
+ {
+  "name": "COB LED Display (Indoor)",
+  "slug": "cob-led-display",
+  "category": "video-walls",
+  "page": 19,
+  "intro": "The COB (Chip on Board) LED Display is designed for high-resolution, close-viewing applications. Combining advanced COB and SMD technology, it delivers crystal-clear visuals, seamless performance, and long-lasting durability, making it ideal for premium indoor environments.",
+  "features": [
+   "COB Technology (1.5 / 1.86mm) – Ultra-fine pixel pitch with dustproof, moisture-resistant, and anti-collision surface",
+   "SMD Technology (P2 / P2.5mm) – High-resolution LED modules with vibrant brightness and wide viewing angles",
+   "Versatile Brightness – Suitable for indoor & outdoor use, adjustable for any lighting condition",
+   "Robust Construction – Strong MS/Aluminum body with easy- to-install cabinets",
+   "Advanced Connectivity – HDMI, USB, Wi-Fi, LAN for seamless integration",
+   "Content Flexibility – Supports images, videos, presentations, 3D content, and live streaming",
+   "Energy-Efficient & Durable – Long-lasting performance with low power consumption"
+  ],
+  "applications": [
+   "Corporate offices, control rooms, auditoriums, retail outlets, malls, airports, hotels, exhibitions, outdoor advertising, and government institutions"
+  ],
+  "why": "",
+  "specs": null
+ },
+ {
+  "name": "Luxury Interior Display",
+  "slug": "luxury-interior-display",
+  "category": "specialty",
+  "page": 21,
+  "intro": "The COB LED Texture Screen is a next-generation display solution crafted for architectural décor and premium interiors. Unlike conventional LED screens that appear black when turned off, this innovative display merges seamlessly into its surroundings with customizable finishes such as wood, stone, tile, or metal textures. Powered by Mini Flip Chip COB technology, it features a smooth, durable surface that is both waterproof and impact-proof. With a 5000:1 contrast ratio and eco-friendly, low-power design, it ensures superior visuals while enhancing luxury environments. When off, it functions as a decorative panel; when on, it transforms into a vivid LED display — effortlessly blending style with technology. A design element when off, a smart display when on — the perfect fusion of aesthetics and innovation.",
+  "features": [],
+  "applications": [],
+  "why": "",
+  "specs": [
+   [
+    "Parameter",
+    "Details"
+   ],
+   [
+    "Display Technology",
+    "COB (Chip on Board) – Mini Flip Chip Technology"
+   ],
+   [
+    "Pixel Pitch Options",
+    "P1.25 mm / P1.53 mm / P1.86 mm"
+   ],
+   [
+    "LED Type",
+    "Full-color, integrated COB encapsulation"
+   ],
+   [
+    "Resolution (per cabinet)",
+    "Varies as per pixel pitch (high-density pixel structure)"
+   ],
+   [
+    "Cabinet Size",
+    "640 × 480 mm / 320 × 480 mm"
+   ],
+   [
+    "Module Size",
+    "Customizable"
+   ],
+   [
+    "Brightness",
+    "400 – 600 nits (higher brightness version under R&D)"
+   ],
+   [
+    "Contrast Ratio",
+    "5000:1"
+   ],
+   [
+    "Viewing Angle",
+    "H: 160° / V: 140°"
+   ],
+   [
+    "Refresh Rate",
+    "≥ 1920 Hz (up to 3840 Hz, depending on configuration)"
+   ],
+   [
+    "Surface Texture",
+    "Customizable: Wood / Tile / Stone / Metal / Decorative finishes"
+   ],
+   [
+    "Screen Appearance (OFF)",
+    "Acts as decorative panel with seamless integration"
+   ],
+   [
+    "Screen Appearance (ON)",
+    "High-definition vivid LED display"
+   ],
+   [
+    "Maintenance Method",
+    "Front service (easy installation & repair)"
+   ],
+   [
+    "Ingress Protection",
+    "Front: IP54 (cleanable with wet mop) / Rear: IP43"
+   ],
+   [
+    "Power Consumption",
+    "Avg. 200–300 W/m²"
+   ],
+   [
+    "Input Voltage",
+    "AC 100–240V, 50/60 Hz"
+   ],
+   [
+    "Control System",
+    "Synchronous / Asynchronous Controller (Wi-Fi, LAN, optional 4G)"
+   ],
+   [
+    "Operating Temperature",
+    "–10°C to +50°C"
+   ],
+   [
+    "Operating Humidity",
+    "10% – 90% RH, non-condensing"
+   ],
+   [
+    "Lifespan",
+    "≥ 100,000 hours"
+   ],
+   [
+    "Installation Method",
+    "Wall-mounted / Embedded / Customized architectural installation"
+   ],
+   [
+    "Weight",
+    "Lightweight cabinet design (depends on size & finish)"
+   ],
+   [
+    "Special Features",
+    "Scratch-resistant, anti-collision, waterproof surface, eco-friendly design"
+   ],
+   [
+    "Applications",
+    "Corporate interiors, hotels, luxury homes, exhibitions, retail showrooms"
+   ],
+   [
+    "Surface Texture",
+    "Wood / Tile / Stone / Metal (Customizable finish)"
+   ],
+   [
+    "Maintenance Method",
+    "Front Service"
+   ]
+  ]
+ },
+ {
+  "name": "Shelf LED Display",
+  "slug": "shelf-led-display",
+  "category": "specialty",
+  "page": 23,
+  "intro": "A slim, high-performance indoor signage solution designed for modern retail and commercial spaces. Its compact 900mm × 60mm size fits perfectly on shelves, counters, and product displays, delivering sharp, vibrant visuals that attract customers and enhance brand communication. With its sleek design and high-resolution display, it's the perfect blend of functionality and style.",
+  "features": [
+   "Compact Size: 900mm (L) × 60mm (H) – ideal for shelves and counters",
+   "Premium Build: Aluminum die-cast cabinet – durable yet lightweight",
+   "High-Resolution Display: Optimized brightness for vivid colors and crisp clarity",
+   "Dynamic Content Support: Videos, images, scrolling text & promotional ads",
+   "Flexible Connectivity: HDMI, USB, Wi-Fi (optional) for seamless updates",
+   "Sleek Design: Slim profile integrates easily with shelving systems"
+  ],
+  "applications": [
+   "Supermarkets, retail stores, showrooms, shopping malls, exhibitions & product branding."
+  ],
+  "why": "The Shelf LED Display is more than just signage—it's a powerful sales driver. By placing engaging content directly where products are displayed, it captures customer attention at the point of decision-making, increasing brand visibility and boosting conversions. Its sleek integration with shelves ensures a clutter-free look, while its vibrant, high-resolution visuals create a premium in-store experience. Designed for impact in compact spaces, it turns every shelf into a smart marketing platform. Turn Every Shelf Into a Sales Magnet.",
+  "specs": null
+ },
+ {
+  "name": "Digital Trolley Standee",
+  "slug": "digital-trolley-standee",
+  "category": "standees",
+  "page": 25,
+  "intro": "A portable, versatile LED signage solution offering customizable sizes and double-sided visibility for maximum engagement. Built with durable materials and high-resolution panels, it delivers vibrant content for both indoor and outdoor use, ensuring your brand message stands out wherever it's placed. Its mobility and sleek design make it a modern alternative to static banners and bulky displays.",
+  "features": [
+   "Customizable Sizes & Pixel Options: Indoor (P2 / P2.5 / P3) & Outdoor (P4–P10)",
+   "Double-Sided Display: 360° visibility with auto-adjustable brightness",
+   "Durable Build: Strong MS powder-coated body with trolley wheels for portability",
+   "Flexible Connectivity: USB, HDMI, LAN, Wi-Fi & optional inbuilt speakers",
+   "Easy Setup: Plug & Play installation and hassle-free relocation"
+  ],
+  "applications": [
+   "Shopping malls, showrooms, exhibitions, airports, retail promotions, outdoor events, hotels & corporate branding."
+  ],
+  "why": "The Digital Trolley Standee is designed to deliver maximum impact with minimum effort. Its double-sided, high-resolution display ensures your promotions and advertisements are visible from every angle, while the portable trolley design allows easy movement between venues and events. Whether indoors or outdoors, it guarantees powerful brand visibility and audience engagement, making it the ultimate flexible signage solution for modern businesses. Your Brand, On the Move.",
+  "specs": null
+ },
+ {
+  "name": "Poster Standee (Indoor)",
+  "slug": "poster-standee-indoor",
+  "category": "standees",
+  "page": 27,
+  "intro": "The Indoor LED Digital Poster Standee is a modern and dynamic alternative to traditional posters. With high-resolution visuals, vibrant colors, and a slim, sleek design, it engages audiences in premium indoor spaces. Its plug-and-play operation and portability make it ideal for advertising, branding, and promotions. Designed for maximum visibility and brand impact, the standee combines advanced LED technology with a refined, professional look that complements any environment. Its customizable screen sizes and pixel pitch options ensure tailored solutions for different spaces, while the lightweight and energy-efficient design makes deployment effortless. Whether it's for retail promotions, corporate communication, or event branding, the Indoor Digital Poster Standee offers a seamless, cost-effective, and high-performing display solution that elevates your marketing campaigns.",
+  "features": [
+   "Multiple Sizes: Customizable screen sizes to suit your space",
+   "Pixel Pitch Options: P1.8 / P2 / P2.5 / P3 / P4 for sharp indoor clarity",
+   "High Brightness & Contrast: Crystal-clear visuals for any indoor environment",
+   "Durable Sleek Body: Professional look with robust construction",
+   "Optional Inbuilt Speakers: Perfect for multimedia presentations",
+   "Advanced Connectivity: USB, HDMI, Wi-Fi, LAN for easy content updates",
+   "Portable & Energy-Efficient: Lightweight, plug-and-play, and easy to move"
+  ],
+  "applications": [
+   "Retail stores, malls, showrooms, airports, hotels, events, exhibitions, corporate spaces, and educational institutions"
+  ],
+  "why": "",
+  "specs": null
+ },
+ {
+  "name": "Poster Standee (Outdoor)",
+  "slug": "poster-standee-outdoor",
+  "category": "standees",
+  "page": 29,
+  "intro": "The Outdoor LED Digital Poster Standee is a high-impact, weather-resistant signage solution designed for outdoor advertising, branding, and promotions. With high-brightness LED panels and multiple pixel pitch options, it ensures clear and vibrant visibility even in direct sunlight. Its rugged, portable, and easy-to-install design makes it perfect for all outdoor environments.",
+  "features": [
+   "Weatherproof Design: IP65-rated for all-weather performance (waterproof & dustproof)",
+   "High Brightness: Clear, vivid visuals even under direct sunlight",
+   "Pixel Options: Indoor – P1.5 / P1.86 / P2 / P2.5 / P3 (non-waterproof) | Outdoor – P3 / P4 (waterproof)",
+   "Slim & Lightweight: 35mm depth, 32 kg weight for easy portability",
+   "Ultra HD 4K Visuals: Magnificent, eye-catching images even from a distance",
+   "Durable & Reliable: Flexible, long-lasting 24×7 performance",
+   "Easy Installation & Maintenance: Hassle-free setup and user-friendly operation",
+   "Energy-Efficient & Plug-and-Play: Portable and convenient for various outdoor events"
+  ],
+  "applications": [
+   "Outdoor events, retail advertising, exhibitions, transportation hubs, showrooms, government campaigns, and public promotions"
+  ],
+  "why": "",
+  "specs": null
+ },
+ {
+  "name": "Digital Portable Standee",
+  "slug": "digital-portable-standee",
+  "category": "standees",
+  "page": 31,
+  "intro": "The Portable Double-Sided Digital Standee is a versatile display solution designed for maximum engagement from both sides. Its sleek, portable design allows easy movement and setup, making it ideal for events, retail spaces, exhibitions, and public areas. Available in indoor and outdoor pixel pitches, it delivers crystal-clear visuals in any environment. Beyond just a display, this standee is a powerful branding tool that captures attention from every angle. The double-sided feature ensures uninterrupted audience reach, while the combination of high brightness, wide viewing angles, and durable build makes it suitable for both high-traffic indoor areas and challenging outdoor conditions. Its portability and plug-and-play setup make it a preferred choice for brands looking to create impactful, dynamic, and flexible communication at scale.",
+  "features": [
+   "Double-Sided Display: 360° visibility to engage audiences from all directions",
+   "Pixel Options: Indoor – P2 / P2.5 / P3 | Outdoor – P4 / P5 / P6 / P8 / P10",
+   "High Brightness & Wide Viewing Angle: Ensures superior image clarity",
+   "Durable Build: MS powder-coated body with slim, elegant design",
+   "Portable & Easy to Move: Equipped with wheels for flexible placement",
+   "Advanced Connectivity: HDMI, USB, Wi-Fi, LAN",
+   "Optional Inbuilt Speakers: Perfect for multimedia content",
+   "Energy-Efficient & Plug-and-Play: Quick setup and low power consumption"
+  ],
+  "applications": [
+   "Malls, showrooms, exhibitions, airports, outdoor events, retail promotions, hotels, and corporate branding"
+  ],
+  "why": "",
+  "specs": null
+ },
+ {
+  "name": "Kiosk Standee (T Type)",
+  "slug": "kiosk-standee-t-type",
+  "category": "standees",
+  "page": 33,
+  "intro": "The T-Type Kiosk Digital Standee is a premium digital signage solution featuring a durable MS powder-coated body and inbuilt speakers for an immersive audio-visual experience. Its elegant T-shaped design ensures stability and modern aesthetics, making it ideal for both interactive (Touch) and non-interactive (Non-Touch) applications. Available in multiple sizes, it provides flexible deployment for a variety of environments.",
+  "features": [
+   "Available Sizes: 32\" / 43\" / 50\" / 55\" / 65\"",
+   "Touch & Non-Touch Options: Interactive browsing or standard display",
+   "Durable Build: MS powder-coated body – sturdy, rust-resistant, and long-lasting",
+   "Inbuilt Speakers: Clear and dynamic audio for engaging presentations",
+   "High-Definition Display: LED/LCD screen with sharp clarity and wide viewing angles",
+   "Plug & Play: Easy setup with multiple connectivity options",
+   "Stable Design: T-shaped base ensures strength and secure placement"
+  ],
+  "applications": [
+   "Education: Schools, colleges, and training centres",
+   "Corporate: Software companies, IT parks, retail companies, established offices",
+   "Healthcare: Super specialty hospitals, hospital chains, authorized medical stores, clinics",
+   "Banking & Finance: Nationalized banks, cooperative banks, financing companies, chit funding offices",
+   "Beauty & Fitness: Spas, salons, gyms, parlours, steam rooms",
+   "Retail & Hospitality: Mobile showrooms, vehicle showrooms, hotels, restaurants, malls, branded stores (clothing, footwear, accessories)"
+  ],
+  "why": "",
+  "specs": null
+ },
+ {
+  "name": "Digital Charging Kiosk",
+  "slug": "digital-charging-kiosk",
+  "category": "standees",
+  "page": 35,
+  "intro": "A smart 2-in-1 solution that combines digital signage display with multi-device charging functionality. Perfect for airports, malls, hospitals, cafés, educational institutes, offices, exhibitions, and other public spaces—where people can charge their smartphones/tablets while engaging with impactful promotional or informational content.",
+  "features": [
+   "2-in-1 Functionality → Digital signage + charging hub",
+   "Flexible Sizes → 32” to 65” for any location",
+   "High Resolution → Full HD & 4K options",
+   "Multi-Charging → USB fast charging + wireless charging",
+   "Smart OS → Android/Windows with Wi-Fi, LAN, USB & HDMI connectivity",
+   "Durable Design → Rugged metal, floor-standing build",
+   "Ideal For → Public spaces, retail, exhibitions, hospitality, education & transport hubs"
+  ],
+  "applications": [],
+  "why": "",
+  "specs": [
+   [
+    "Parameter",
+    "32”",
+    "43”",
+    "49”",
+    "55”",
+    "65”"
+   ],
+   [
+    "Display Type",
+    "LED/ LCD",
+    "LED/ LCD",
+    "LED/ LCD",
+    "LED/ LCD",
+    "LED/ LCD"
+   ],
+   [
+    "Resolution",
+    "1920×1080(FHD)",
+    "1920×1080(FHD)",
+    "1920×1080(FHD)",
+    "3840×2160(4K)",
+    "3840×2160(4K)"
+   ],
+   [
+    "Aspect Ratio",
+    "16:9",
+    "16:9",
+    "16:9",
+    "16:9",
+    "16:9"
+   ],
+   [
+    "Brightness",
+    "350–500nits",
+    "350–500nits",
+    "350–500nits",
+    "400–600nits",
+    "400–600nits"
+   ],
+   [
+    "OSOptions",
+    "Android/Windows",
+    "Android/Windows",
+    "Android/Windows",
+    "Android/Windows",
+    "Android/Windows"
+   ],
+   [
+    "TouchOption",
+    "Capacitive(Optional)",
+    "Capacitive(Optional)",
+    "Capacitive(Optional)",
+    "Capacitive(Optional)",
+    "Capacitive(Optional)"
+   ],
+   [
+    "Connectivity",
+    "HDMI,USB,Wi-Fi, LAN",
+    "HDMI,USB,Wi-Fi, LAN",
+    "HDMI,USB,Wi-Fi,",
+    "LANHDMI,USB,Wi-Fi,",
+    "LANHDMI,USB,Wi-Fi, LAN"
+   ],
+   [
+    "Speakers",
+    "Built-inStereo",
+    "Built-inStereo",
+    "Built-inStereo",
+    "Built-inStereo",
+    "Built-inStereo"
+   ],
+   [
+    "ChargingPorts",
+    "6–12USBFast- ChargingPorts(2.1A each) + Wireless",
+    "Charging(optional)",
+    "Same",
+    "Same",
+    "Same"
+   ],
+   [
+    "Cabinet Material",
+    "ColdRolledSteel/",
+    "Same",
+    "Same",
+    "Same",
+    "Same"
+   ],
+   [
+    "Mounting",
+    "Floor-StandingKiosk",
+    "Floor-StandingKiosk",
+    "Floor-StandingKiosk",
+    "Floor-StandingKiosk",
+    "Floor-StandingKiosk"
+   ],
+   [
+    "Power Supply",
+    "AC100–240V,",
+    "Same",
+    "Same",
+    "Same",
+    "Same"
+   ],
+   [
+    "OperatingTemp.",
+    "–10°Cto+50°C",
+    "–10°Cto+50°C",
+    "–10°Cto+50°C",
+    "–10°Cto+50°C",
+    "–10°Cto+50°C"
+   ],
+   [
+    "Applications",
+    "Malls, Airports,",
+    "Same",
+    "Same",
+    "Same",
+    "Same"
+   ]
+  ]
+ },
+ {
+  "name": "Glass Standee (T Type)",
+  "slug": "glass-standee-t-type",
+  "category": "standees",
+  "page": 37,
+  "intro": "The T-Type Glass Digital Standee is a premium indoor display solution that combines luxury aesthetics with advanced technology. Featuring a sleek glass finish and durable aluminum body, it is available in Black, Silver, and Gold, and offered in multiple sizes to suit any indoor environment. With Touch and Non-Touch options, Full HD & 4K Ultra HD quality, and advanced memory configurations, it delivers stunning visuals and powerful performance for every application.",
+  "features": [
+   "Available Sizes: 32\", 43\", 50\", 55\"",
+   "Premium Colors & Finish: Black, Silver, Gold with sleek glass panel",
+   "Display Quality: Full HD & 4K Ultra HD for sharp, vibrant visuals",
+   "Touch & Non-Touch Options: Interactive or standard display use",
+   "Durable Construction: Strong aluminum body with elegant glass finish",
+   "High Brightness & Wide Viewing Angle: Perfect for indoor spaces",
+   "Memory Configurations: 1GB RAM + 8GB Storage | 2GB RAM + 16GB Storage",
+   "Connectivity Options: HDMI, USB, Wi-Fi, LAN for seamless content management",
+   "Inbuilt Speakers: Clear audio for multimedia presentations",
+   "Plug & Play: Easy setup with sleek, modern design"
+  ],
+  "applications": [
+   "Corporate offices, malls, hotels, airports, exhibitions, retail outlets, luxury showrooms, and educational institutes"
+  ],
+  "why": "",
+  "specs": null
+ },
+ {
+  "name": "Digital Standee (A Type)",
+  "slug": "digital-standee-a-type",
+  "category": "standees",
+  "page": 39,
+  "intro": "The A-Type Digital Standee is a sleek and durable display solution designed for both interactive and standard digital signage applications. Built with a strong MS powder-coated body and inbuilt speakers, it delivers a complete multimedia experience. Available in Touch and Non-Touch variants, it offers flexibility and high performance across a variety of industries.",
+  "features": [
+   "Available Sizes: 32\" & 43\" to suit different space requirements",
+   "Touch & Non-Touch Options: Interactive or standard display use",
+   "Durable Build: MS powder-coated body – strong, rust-resistant, and long-lasting",
+   "Inbuilt Speakers: High-quality audio for multimedia presentations",
+   "High-Definition Display: Vibrant visuals with wide viewing angles",
+   "Plug & Play: Easy setup with multiple connectivity options",
+   "Portable & Modern Design: Sleek, contemporary look with reliable performance"
+  ],
+  "applications": [
+   "Showrooms, malls, retail stores, restaurants, hotels, exhibitions, airports, corporate offices, educational institutions",
+   "Corporate Sector: Software companies, IT parks, retail companies, established offices",
+   "Healthcare: Super specialty hospitals, hospital chains, authorized medical stores, clinics",
+   "Banking & Finance: Nationalized banks, cooperative banks, financing companies, chit funding offices",
+   "Beauty & Fitness: Spas, salons, gyms, parlours, steam rooms"
+  ],
+  "why": "",
+  "specs": null
+ },
+ {
+  "name": "Glass Standee (A Type)",
+  "slug": "glass-standee-a-type",
+  "category": "standees",
+  "page": 41,
+  "intro": "The A-Type Glass Digital Standee is an elegant indoor display solution that combines premium design with high-performance technology. Featuring a luxury glass finish and durable aluminum body, it is available in Black, Silver, and Gold and multiple sizes to suit any indoor environment. With Touch and Non-Touch options, Full HD & 4K Ultra HD quality, and advanced configurations, it delivers stunning visuals and smooth performance for premium indoor spaces.",
+  "features": [
+   "Available Sizes: 32\", 43\", 50\", 55\"",
+   "Premium Colors & Finish: Black, Silver, Gold with sleek glass design",
+   "Display Quality: Full HD & 4K Ultra HD resolution for crisp, vibrant visuals",
+   "Touch & Non-Touch Models: Interactive or standard display options",
+   "Durable Build: Strong aluminum body with glass panel for longevity and style",
+   "High Brightness & Wide Viewing Angle: Perfect for indoor spaces",
+   "Memory Configurations: 1GB RAM + 8GB Storage | 2GB RAM + 16GB Storage",
+   "Connectivity Options: USB, HDMI, Wi-Fi, LAN for seamless content management",
+   "Inbuilt Speakers: Dynamic audio for multimedia presentations",
+   "Slim & Modern Design: Easy placement and stylish appearance"
+  ],
+  "applications": [
+   "Corporate offices, retail showrooms, malls, hotels, airports, exhibitions, educational institutions, and luxury venues"
+  ],
+  "why": "",
+  "specs": null
+ },
+ {
+  "name": "Digital Standee (K Type)",
+  "slug": "digital-standee-k-type",
+  "category": "standees",
+  "page": 43,
+  "intro": "The K-Type Digital Standee is a premium signage solution that blends style, durability, and performance. Featuring a strong MS powder-coated body, it offers long-lasting reliability while maintaining a modern, elegant look. Available in Touch and Non-Touch models, it provides flexibility for interactive or display-only applications across various environments. Built for high-impact communication and audience engagement, the K-Type Standee is designed to deliver crystal-clear visuals with dynamic audio support. Its versatile design makes it suitable for branding, advertising, and information display in both professional and commercial settings. With easy plug-and-play functionality, seamless connectivity, and a sleek aesthetic, it is the perfect choice for organizations seeking to create a memorable and interactive digital experience for their customers.",
+  "features": [
+   "Touch & Non-Touch Options: Interactive or standard display use",
+   "Durable Build: MS powder-coated body – strong, rust-resistant, and long-lasting",
+   "Inbuilt Speakers: Clear and powerful audio playback",
+   "High-Definition Display: Sharp visuals with vibrant colors",
+   "Plug & Play: Easy setup with multiple input and connectivity options",
+   "Sleek Design: Modern look suitable for indoor and semi-outdoor spaces"
+  ],
+  "applications": [
+   "Showrooms, retail stores, malls, exhibitions, corporate offices, restaurants, airports, hotels, and educational institutions"
+  ],
+  "why": "",
+  "specs": null
+ },
+ {
+  "name": "Digital Mirror Standee",
+  "slug": "digital-mirror-standee",
+  "category": "mirror-table",
+  "page": 45,
+  "intro": "Redefine the way your brand communicates with the Mirror Digital Standee – a perfect fusion of luxury, style, and technology. More than just a display, it doubles up as an elegant reflective mirror while delivering high-impact digital content. With its sleek MS powder-coated body and size options of 32\", 43\", 50\", and 55\", this standee adds sophistication to any environment while grabbing instant attention.",
+  "features": [
+   "Available Sizes: 32\", 43\", 50\", 55\"",
+   "Reflective Mirror Surface: Functions both as a stylish mirror and dynamic display",
+   "Durable Build: Strong MS powder-coated body that's rust-resistant and long- lasting",
+   "Connectivity Options: Wi-Fi, USB, HDMI, LAN for hassle-free content updates",
+   "Inbuilt Speakers: Crystal-clear sound for immersive multimedia experiences",
+   "Content Support: Videos, images, ads, animations & interactive displays (Touch & Non-Touch models)",
+   "Premium Design: Sleek and modern – built to impress"
+  ],
+  "applications": [
+   "Malls, hotels, salons, gyms, retail outlets, fashion brands, exhibitions, showrooms, and corporate spaces where aesthetics meet engagement."
+  ],
+  "why": "Because it's not just signage – it's a statement. The Mirror Digital Standee instantly elevates your brand presence, captivates customers, and creates an unforgettable impression. Whether you're looking to promote offers, display brand stories, or simply add a luxurious touch to your space, this standee ensures your brand always stands out. Stylish, smart, and powerful – it's the future of digital branding.",
+  "specs": null
+ },
+ {
+  "name": "Wall Mount Mirror Display",
+  "slug": "wall-mount-mirror-display",
+  "category": "mirror-table",
+  "page": 47,
+  "intro": "A stylish digital signage solution that doubles as a premium mirror and high-resolution display. Perfect for salons, retail stores, hotels, and luxury spaces, available in Round, Rectangle, and Owl shapes with sizes 15.5”, 18.5”, 24”, 32”.",
+  "features": [
+   "Dual functionality: Mirror OFF, display ON",
+   "Multiple shapes & sizes",
+   "Full HD 1920×1080 display",
+   "Android/Windows OS, Wi-Fi & LAN",
+   "Optional capacitive touch",
+   "4mm tempered glass, wall-mount design",
+   "Built-in stereo speakers"
+  ],
+  "applications": [
+   "Salons & Studios: Service menus, offers",
+   "Retail & Showrooms: Promotions, product highlights",
+   "Hotels & Restaurants: Guest info, advertisements",
+   "Home Interiors: Smart décor with entertainment",
+   "Offices: Branding at lobbies and receptions"
+  ],
+  "why": "",
+  "specs": [
+   [
+    "Parameter",
+    "15.5inch",
+    "18.5 inch",
+    "24inch",
+    "32inch"
+   ],
+   [
+    "DisplayType",
+    "LED/LCD",
+    "LED/LCD",
+    "LED/LCD",
+    "LED/LCD"
+   ],
+   [
+    "Resolution",
+    "1366×768(HD)",
+    "1920×1080(FHD)",
+    "1920×1080(FHD)",
+    "1920×1080(FHD)"
+   ],
+   [
+    "AspectRatio",
+    "16:9",
+    "16:9",
+    "16:9",
+    "16:9"
+   ],
+   [
+    "Brightness",
+    "300–400nits",
+    "300–400nits",
+    "350–450nits",
+    "400–500nits"
+   ],
+   [
+    "Touch Option",
+    "Capacitive(Optional)",
+    "Capacitive(Optional)",
+    "Capacitive(Optional)",
+    "Capacitive(Optional)"
+   ],
+   [
+    "GlassType",
+    "4mmTempered Mirror Glass",
+    "4mmTempered Mirror Glass",
+    "4mmTempered Mirror Glass",
+    "4mmTempered Mirror Glass"
+   ],
+   [
+    "AvailableShapes",
+    "Round/Rectangle/ Owl",
+    "Round/Rectangle/ Owl",
+    "Round/Rectangle/ Owl",
+    "Round/Rectangle/ Owl"
+   ],
+   [
+    "OS(Optional)",
+    "Android/Windows",
+    "Android/Windows",
+    "Android/Windows",
+    "Android/Windows"
+   ],
+   [
+    "Connectivity",
+    "HDMI,USB,Wi-Fi,LAN",
+    "HDMI,USB,Wi-Fi,LAN",
+    "HDMI,USB,Wi-Fi,LAN",
+    "HDMI,USB,Wi-Fi,LAN"
+   ],
+   [
+    "Speakers",
+    "Built-inStereo",
+    "Built-inStereo",
+    "Built-inStereo",
+    "Built-inStereo"
+   ],
+   [
+    "Mounting",
+    "WallMount",
+    "WallMount",
+    "WallMount",
+    "WallMount"
+   ],
+   [
+    "PowerSupply",
+    "AC100–240V, 50/60Hz",
+    "AC100–240V, 50/60Hz",
+    "AC100–240V, 50/60Hz",
+    "AC100–240V, 50/60Hz"
+   ],
+   [
+    "ApplicationAreas",
+    "Salon, Retail, Home, Hotel",
+    "Salon, Retail, Home, Hotel",
+    "Salon, Retail, Home, Hotel",
+    "Salon, Retail, Home, Hotel"
+   ]
+  ]
+ },
+ {
+  "name": "Touchscreen Table Display",
+  "slug": "touchscreen-table-display",
+  "category": "mirror-table",
+  "page": 49,
+  "intro": "The Premium Touchscreen Table is an innovative display solution that transforms traditional furniture into a powerful interactive system. Featuring multi-touch technology, it allows users to engage with digital content seamlessly. Designed with elegance, durability, and functionality, these tables are perfect for both business and educational environments, combining style with advanced technology.",
+  "features": [
+   "Multiple Screen Sizes: Ultra-responsive multi-touch technology for smooth interaction",
+   "Durable Build: Premium MS/Aluminum body with tempered glass for safety and longevity",
+   "High-Resolution Display: Vibrant visuals with wide viewing angles",
+   "Connectivity Options: Wi-Fi, USB, HDMI, LAN for easy content management",
+   "Inbuilt Speakers: Clear audio for presentations, videos, and multimedia",
+   "Content Support: Images, videos, presentations, games, and interactive apps",
+   "Sleek Design: Modern, stylish, and suitable for any interior"
+  ],
+  "applications": [
+   "Corporate offices, hotels, restaurants, lounges, malls, exhibitions, gaming zones, educational institutes, and retail showrooms"
+  ],
+  "why": "",
+  "specs": null
+ },
+ {
+  "name": "Digital Table Top Display",
+  "slug": "digital-table-top-display",
+  "category": "mirror-table",
+  "page": 51,
+  "intro": "The Tabletop Digital Standee is a sleek and modern display solution designed to deliver impactful brand communication in a compact format. Available in 10.1\", 15\", and 18\" screen sizes, it is perfect for counters, reception areas, retail spaces, and events, offering vibrant visuals and interactive content in a portable, user-friendly design. Its elegant design ensures it complements any interior while providing a high-tech touch to your brand experience.",
+  "features": [
+   "Display Sizes: 10.1\", 15\", 18\" with high-definition LED/LCD screens",
+   "Resolution: 800×1280 (HD) IPS display for crisp visuals",
+   "Compact & Sleek Design: Ideal for tabletops, counters, and retail spaces",
+   "Plug & Play: Easy setup with included Type-C data cable",
+   "Connectivity Options: Wi-Fi and Bluetooth for seamless content updates",
+   "Content Support: Photos, videos, and custom branding (logo, layout, language)",
+   "Energy-Efficient: Low power consumption for sustainable operation",
+   "Portable & User-Friendly: Lightweight design for easy placement and mobility"
+  ],
+  "applications": [
+   "Restaurants, retail stores, hotels, exhibitions, showrooms, banks, reception desks, and promotional events."
+  ],
+  "why": "The Tabletop Digital Standee transforms any small space into a powerful communication platform. It's perfect for capturing customer attention, displaying promotional content, and elevating brand presence without taking up valuable space. Its portability and ease of use make it ideal for temporary setups, events, or rotating content, while the high-definition display ensures every message is clear, vibrant, and memorable. With this standee, even compact spaces become impactful stages for your brand story.",
+  "specs": null
+ },
+ {
+  "name": "Table Top Display A4",
+  "slug": "table-top-display-a4",
+  "category": "mirror-table",
+  "page": 53,
+  "intro": "The Table Top Digital Signage Holder is a sleek and compact display solution designed for effective communication at counters, reception desks, and retail spaces. With an A4-sized digital screen, it offers the perfect balance of portability and visibility, making it ideal for showcasing promotions, menus, product highlights, or branding messages.",
+  "features": [
+   "A4 Size Display: Compact yet highly visible for impactful messaging",
+   "Modern Design: Sleek and stylish, fits any table or counter setup",
+   "Plug & Play Connectivity: Includes free Type-C data cable for easy setup and charging",
+   "Content Support: Videos, images, animations, and scrolling text",
+   "Lightweight & Durable: Easy to operate and move as needed"
+  ],
+  "applications": [
+   "Restaurants, cafes, showrooms, banks, retail counters, hotels, exhibitions, and reception areas."
+  ],
+  "why": "The A4 Table Top Digital Signage Holder is more than just a screen—it's a powerful branding tool in a compact form. Whether you want to upsell at the counter, inform guests at reception, or display eye-catching offers in a restaurant, this device ensures your message never goes unnoticed. Portable, professional, and easy to use, it brings big-brand impact to small spaces, making every interaction an opportunity to impress and influence.",
+  "specs": null
+ },
+ {
+  "name": "Digital Photo Frame",
+  "slug": "digital-photo-frame",
+  "category": "mirror-table",
+  "page": 55,
+  "intro": "The 10.1-inch Digital Photo Frame is a modern and stylish solution for displaying memories and multimedia content. Its slim, sleek design fits seamlessly into any space, while Wi-Fi connectivity allows for easy sharing and updates from mobile devices. Perfect for keeping cherished moments alive, it brings a personal touch to homes, offices, and professional spaces alike.",
+  "features": [
+   "10.1\" HD Display: Vibrant colors and sharp clarity for stunning visuals",
+   "Wi-Fi Connectivity: Instantly share photos and videos from mobile devices",
+   "Sleek & Slim Design: Perfect for home, office, showrooms, or reception areas",
+   "Content Support: Photos, videos, slideshows, and other multimedia formats",
+   "Plug & Play: Simple setup with mobile app support",
+   "Portable & User-Friendly: Lightweight and easy to operate"
+  ],
+  "applications": [
+   "Homes, offices, hotels, showrooms, reception desks, exhibitions, and gifting."
+  ],
+  "why": "The 10.1\" Digital Photo Frame is more than just a display—it's a smart way to relive and share memories with style and convenience. Whether you want to brighten up your living space, add a personalized touch to your office, or create an impressive visual display at a showroom, this frame ensures every photo and video comes to life with clarity and vibrance. Easy to operate, portable, and connected, it's the perfect blend of technology and elegance.",
+  "specs": null
+ }
+]
